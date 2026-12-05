@@ -1,6 +1,8 @@
 # chatrix_mobile
 chatrix_mobile
 
+[Update v3.0.0](https://github.com/mrswordsl/chatrix_mobile/releases/tag/3.0.0)
+
 [Update v2.2.0](https://github.com/mrswordsl/chatrix_mobile/releases/tag/2.2.0)
 
 [Update v2.1.0](https://github.com/mrswordsl/chatrix_mobile/releases/tag/2.1.0)
